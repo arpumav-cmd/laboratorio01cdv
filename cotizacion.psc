@@ -3,13 +3,13 @@ Algoritmo cotizacion
  	Definir numDocumentos,cantidadHojas como entero
 	definir costoHoja, costoTotal Como Real
 	
-	Escribir "Ingrese el código del documento que será registrado"
+	Escribir "Ingrese el cÃ³digo del documento que serÃ¡ registrado"
 	Leer codProc
-	Escribir "Còdigo registrado con éxito"
+	Escribir "CÃ²digo registrado con Ã©xito"
 	
-	Escribir "Ingrese el número de documento"
+	Escribir "Ingrese el nÃºmero de documento"
 	Leer numDocumentos
-	Escribir "Número identificado"
+	Escribir "NÃºmero identificado"
 	
 	Escribir "Ingrese la cantidad de hojas que contiene el documento"
 	Leer cantidadHojas
@@ -17,7 +17,8 @@ Algoritmo cotizacion
 	
 	costoTotal<-cantidadHojas*costoHoja
 	
-Escribir 	
+Escribir 	"El precio es ", costototal
+Escrbir "Finalizado"
 
 	
 FinAlgoritmo
